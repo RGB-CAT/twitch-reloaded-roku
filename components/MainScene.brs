@@ -56,9 +56,6 @@ function init()
     m.lastScene = ""
     m.lastLastScene = ""
 
-    getInfo = createObject("RoSGNode", "GetInfo")
-    getInfo.control = "RUN"
-
     m.stream = createObject("RoSGNode", "ContentNode")
     m.stream["streamFormat"] = "hls"
 
